@@ -1,0 +1,242 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO cpu_top
+  CLASS BLOCK ;
+  FOREIGN cpu_top ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 89.925 BY 100.645 ;
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met4 ;
+        RECT 17.850 10.640 19.450 90.000 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 37.515 10.640 39.115 90.000 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 57.180 10.640 58.780 90.000 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 76.845 10.640 78.445 90.000 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 23.240 84.420 24.840 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 42.960 84.420 44.560 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 62.680 84.420 64.280 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 82.400 84.420 84.000 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met4 ;
+        RECT 14.550 10.640 16.150 90.000 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 34.215 10.640 35.815 90.000 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 53.880 10.640 55.480 90.000 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 73.545 10.640 75.145 90.000 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 19.940 84.420 21.540 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 39.660 84.420 41.260 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 59.380 84.420 60.980 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 79.100 84.420 80.700 ;
+    END
+  END VPWR
+  PIN alu_dbg[0]
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 25.850 0.000 26.130 4.000 ;
+    END
+  END alu_dbg[0]
+  PIN alu_dbg[1]
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met3 ;
+        RECT 85.925 71.440 89.925 72.040 ;
+    END
+  END alu_dbg[1]
+  PIN alu_dbg[2]
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 77.370 0.000 77.650 4.000 ;
+    END
+  END alu_dbg[2]
+  PIN alu_dbg[3]
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 27.240 4.000 27.840 ;
+    END
+  END alu_dbg[3]
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.852000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 54.440 4.000 55.040 ;
+    END
+  END clk
+  PIN mem_dbg[0]
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 0.090 0.000 0.370 4.000 ;
+    END
+  END mem_dbg[0]
+  PIN mem_dbg[1]
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 61.270 96.645 61.550 100.645 ;
+    END
+  END mem_dbg[1]
+  PIN mem_dbg[2]
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.445500 ;
+    PORT
+      LAYER met3 ;
+        RECT 85.925 17.040 89.925 17.640 ;
+    END
+  END mem_dbg[2]
+  PIN mem_dbg[3]
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 35.510 96.645 35.790 100.645 ;
+    END
+  END mem_dbg[3]
+  PIN pc_dbg[0]
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 87.030 96.645 87.310 100.645 ;
+    END
+  END pc_dbg[0]
+  PIN pc_dbg[1]
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 51.610 0.000 51.890 4.000 ;
+    END
+  END pc_dbg[1]
+  PIN pc_dbg[2]
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 81.640 4.000 82.240 ;
+    END
+  END pc_dbg[2]
+  PIN pc_dbg[3]
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 9.750 96.645 10.030 100.645 ;
+    END
+  END pc_dbg[3]
+  PIN reset
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met3 ;
+        RECT 85.925 44.240 89.925 44.840 ;
+    END
+  END reset
+  OBS
+      LAYER li1 ;
+        RECT 5.520 10.795 84.180 89.845 ;
+      LAYER met1 ;
+        RECT 0.070 10.640 87.330 90.000 ;
+      LAYER met2 ;
+        RECT 0.100 96.365 9.470 96.645 ;
+        RECT 10.310 96.365 35.230 96.645 ;
+        RECT 36.070 96.365 60.990 96.645 ;
+        RECT 61.830 96.365 86.750 96.645 ;
+        RECT 0.100 4.280 87.300 96.365 ;
+        RECT 0.650 3.670 25.570 4.280 ;
+        RECT 26.410 3.670 51.330 4.280 ;
+        RECT 52.170 3.670 77.090 4.280 ;
+        RECT 77.930 3.670 87.300 4.280 ;
+      LAYER met3 ;
+        RECT 3.990 82.640 85.925 89.925 ;
+        RECT 4.400 81.240 85.925 82.640 ;
+        RECT 3.990 72.440 85.925 81.240 ;
+        RECT 3.990 71.040 85.525 72.440 ;
+        RECT 3.990 55.440 85.925 71.040 ;
+        RECT 4.400 54.040 85.925 55.440 ;
+        RECT 3.990 45.240 85.925 54.040 ;
+        RECT 3.990 43.840 85.525 45.240 ;
+        RECT 3.990 28.240 85.925 43.840 ;
+        RECT 4.400 26.840 85.925 28.240 ;
+        RECT 3.990 18.040 85.925 26.840 ;
+        RECT 3.990 16.640 85.525 18.040 ;
+        RECT 3.990 10.715 85.925 16.640 ;
+      LAYER met4 ;
+        RECT 48.135 27.375 48.465 48.785 ;
+  END
+END cpu_top
+END LIBRARY
+

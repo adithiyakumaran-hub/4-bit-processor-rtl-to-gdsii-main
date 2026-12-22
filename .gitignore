@@ -1,0 +1,42 @@
+# Simulation & temporary build outputs
+*.vvp
+*.vcd
+*.out
+mc4bit_tb
+a.out
+
+# OpenLane run directories inside the design folder (curated reports/logs are tracked in Physical_Design/)
+mc4bit-openlane-student/runs/
+runs/
+
+# Heavy intermediate physical design databases & library caches
+*.odb
+*.spef
+*.sdf
+*.drc.mag
+*.lef.mag
+*.magic.gds
+*.bak
+
+# Local Windows KLayout helper folder (GDSII deliverable is tracked in GDSII/cpu_top.gds)
+klayout_view/
+
+# Local PDK / Docker / Python / OS / Editor artifacts
+.ciel/
+__pycache__/
+*.pyc
+*.pyo
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+*.token
