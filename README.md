@@ -1,6 +1,13 @@
 # 4-Bit Processor Design and Physical Implementation
 ### RTL-to-GDSII using OpenLane and SKY130A
 
+![Verilog](https://img.shields.io/badge/HDL-Verilog-blue)
+![OpenLane](https://img.shields.io/badge/ASIC-OpenLane-orange)
+![PDK](https://img.shields.io/badge/PDK-SKY130A-green)
+![RTL Verification](https://img.shields.io/badge/RTL%20Tests-12%2F12%20PASS-brightgreen)
+![Magic DRC](https://img.shields.io/badge/Magic%20DRC-0%20Violations-brightgreen)
+![LVS](https://img.shields.io/badge/Netgen%20LVS-LEF%20Mode%20%7C%200%20Mismatches-blue)
+
 An end-to-end digital ASIC implementation of a **4-bit multi-cycle processor (`cpu_top`)** taken from synthesizable Verilog RTL through functional verification, logic synthesis, floorplanning, power planning, placement, clock tree synthesis, routing, parasitic extraction, static timing analysis, physical signoff, and final **GDSII** layout visualization on the **SkyWater 130nm (`sky130A`)** open-source PDK.
 
 ---
