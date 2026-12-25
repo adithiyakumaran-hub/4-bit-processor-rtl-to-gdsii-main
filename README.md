@@ -4,7 +4,19 @@
 An end-to-end digital ASIC implementation of a **4-bit multi-cycle processor (`cpu_top`)** taken from synthesizable Verilog RTL through functional verification, logic synthesis, floorplanning, power planning, placement, clock tree synthesis, routing, parasitic extraction, static timing analysis, physical signoff, and final **GDSII** layout visualization on the **SkyWater 130nm (`sky130A`)** open-source PDK.
 
 ---
+### Project Highlights
 
+| Feature | Implementation |
+|---|---|
+| Architecture | 4-bit Multi-cycle Processor |
+| HDL | Verilog |
+| RTL Verification | 12/12 checks passed |
+| ASIC Flow | OpenLane v1.0.2 |
+| Technology | SkyWater SKY130A |
+| Physical Verification | Magic DRC + Netgen LEF-mode LVS |
+| Final Layout | GDSII |
+
+**Quick Navigation:** [Architecture](#3-architecture) · [RTL Verification](#5-rtl-functional-verification) · [Physical Design](#6-physical-design-implementation) · [Results](#8-results-and-analysis) · [GDSII Layout](#9-final-gdsii-layout)
 ## 1. Project Overview
 
 This project demonstrates the complete **RTL-to-GDSII** backend physical design flow using open-source EDA tools:
